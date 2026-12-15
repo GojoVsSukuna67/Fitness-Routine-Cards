@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightcyan;
+    margin: 20px;
+    padding: 25px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+    font-weight: bold;
+}
+
+.intro {
+    width: 800px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 2px solid darkgreen;
+}
+
+.routine-card {
+    width:250px;
+    height: 260px;
+    float: left;
+    margin: 20px;
+    padding: 18px;
+    border: 3px solid seagreen;
+    background-color: #ffffff;
+}
+
+h2 {
+    color: darkblue;
+    font-size: 22px;
+}
+
+.routine-card p {
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+.time {
+    color: darkred;
+    font-weight: bold;
+}
+
+.clear-section {
+    clear: both;
+}
+
+.note {
+    width: 800px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 2px solid dashed orange;
+    background-color: #fff8e1;
+}
+
